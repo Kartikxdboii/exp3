@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: white;
+      color: black;
+    }
+
+    .dark-mode {
+      background-color: #121212;
+      color: white;
+    }
+
+    header {
+      background-color: green;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .container {
+      display: flex;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    nav {
+      background-color: #f0f0f0;
+      width: 200px;
+      padding: 15px;
+      overflow-y: auto;
+    }
+
+    .dark-mode nav {
+      background-color: #333;
+    }
+
+    nav ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    nav li {
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: blue;
+    }
+
+    .dark-mode nav a {
+      color: lightblue;
+    }
+
+    main {
+      flex: 1;
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    footer {
+      background-color: green;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Admin Dashboard</h1>
+  <label>
+    Dark Mode
+    <input type="checkbox" id="modeToggle">
+  </label>
+</header>
+
+<div class="container">
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Users</a></li>
+      <li><a href="#">Settings</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Welcome, Admin!</h2>
+    <p>This is the main content area.</p>
+  </main>
+</div>
+
+<footer>
+  &copy; 2025 Admin Panel
+</footer>
+
+<script>
+  const toggle = document.getElementById("modeToggle");
+  toggle.addEventListener("change", function () {
+    document.body.classList.toggle("dark-mode");
+  });
+</script>
+
+</body>
+</html>
